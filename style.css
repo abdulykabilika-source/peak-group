@@ -1,0 +1,391 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+nav {nav 
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+    padding: 20px;
+    background: #111;
+}
+
+nav h2 {
+    color: white;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-right: 20px;
+}nav {
+    background-color: white;
+    padding: 20px;
+}
+
+nav h2 {
+    display: inline;
+    margin-right: 50px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    margin-right: 25px;
+}
+.hero {
+    min-height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 60px 20px;
+    background-image: linear-gradient(
+        rgba(0, 0, 0, 0.55),
+        rgba(0, 0, 0, 0.55)
+    ), url("assets/hero-bg.jpg");
+    background-size: cover;
+    background-position: center;
+    color: white;
+
+}
+
+.hero h1 {
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    color: purple;
+    font-size: 20px;
+}
+
+.hero button {
+    padding: 15px 30px;
+    margin-top: 20px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+.services {
+    background-color: purple;
+.hero button {
+    padding: 15px 30px;
+    margin-top: 20px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    background-color: #f5b400;
+    color: black;
+    font-weight: bold;
+    border-radius: 5px;
+}
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.services h2 {
+    font-size: 35px;
+    margin-bottom: 40px;
+}
+
+.service-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.service {
+    width: 220px;
+    padding: 25px;
+    background-color: #eeeeee;
+}
+
+.service h3 {
+    font-size: 22px;
+}
+
+.service p {
+    color: #555;
+}
+.portfolio {
+    background-color: black;
+    color: purple;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.portfolio h2 {
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+.portfolio-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 40px;
+}
+
+.portfolio-item {
+    width: 220px;
+    padding: 30px;
+    background-color: #222;
+}
+
+.portfolio-item h3 {
+    font-size: 20px;
+}
+
+.portfolio-item p {
+    color: #ccc;
+}
+.products {
+    background-color: gold;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.products h2 {
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+.product-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 40px;
+}
+
+.product {
+    width: 200px;
+    padding: 30px 20px;
+    background-color: #eeeeee;
+    border-radius: 10px;
+}
+
+.product h3 {
+    font-size: 22px;
+}
+
+.product p {
+    color: #555;
+}
+
+.product strong {
+    display: block;
+    margin-top: 15px;
+    font-size: 18px;
+}
+.contact {
+    background-color: #eeeeee;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.contact h2 {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.contact p {
+    font-size: 18px;
+    color: #555;
+}
+
+.whatsapp {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 15px 30px;
+    background-color: #111;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+.whatsapp {
+    display: inline-block;
+    padding: 15px 25px;
+    background-color: #f5b400;
+    color: black;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+}
+
+.whatsapp:hover {
+    opacity: 0.8;
+}
+.whatsapp-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 25px;
+}
+
+.whatsapp {
+    display: inline-block;
+    padding: 15px 25px;
+    background-color: #111;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.whatsapp:hover {
+    opacity: 0.8;
+}
+footer {
+    background-color: #111;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+footer h2 {
+    margin-bottom: 10px;
+}
+
+footer p {
+    color: #ccc;
+}
+@media (max-width: 600px) {
+
+    nav {
+        text-align: center;
+    }
+
+    nav h2 {
+        display: block;
+        margin-right: 0;
+        margin-bottom: 20px;
+    }
+
+    nav a {
+        display: block;
+        margin: 12px 0;
+    }
+
+    .hero {
+        padding: 70px 15px;
+    }
+
+    .hero h1 {
+        font-size: 35px;
+    }
+
+    .hero p {
+        font-size: 17px;
+    }
+
+    .services h2,
+    .portfolio h2,
+    .products h2,
+    .contact h2 {
+        font-size: 30px;
+    }
+
+    .service,
+    .product,
+    .portfolio-item {
+        width: 85%;
+    }
+
+    .whatsapp-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .whatsapp {
+        width: 80%;
+    }
+.about {
+    background-color: #f5b400;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.about h2 {
+    font-size: 35px;
+    margin-bottom: 25px;
+}
+
+.about p {
+    max-width: 800px;
+    margin: 15px auto;
+    font-size: 18px;
+    line-height: 1.7;
+}
+.quote-form {
+    max-width: 600px;
+    margin: 40px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.quote-form input,
+.quote-form select,
+.quote-form textarea {
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+}
+
+.quote-form textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.quote-form button {
+    padding: 15px;
+    border: none;
+    background-color: #f5b400;
+    color: black;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 5px;
+}
+.social-links {
+    margin: 25px 0;
+}
+
+.social-links a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: bold;
+}
+
+.social-links a:hover {
+    color: #f5b400;
+}
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <h1>PEAK GROUP</h1>
+
+        <h2>WE SERVE THROUGH CREATIVITY</h2>
+
+        <p>
+            Printing, Branding, Graphic Design
+            and Promotional Products.
+        </p>
+
+        <a href="#contact" class="hero-button">
+            GET A QUOTE
+        </a>
+
+    </div>
+
+</section>
